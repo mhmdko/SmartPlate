@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Home</h2>
+  {% if user.is_authenticated %}
+    <p>You are logged in. This is where your dashboard would be.</p>
+  {% else %}
+    <p>Welcome! Please <a href="{% url 'account_login' %}">log in</a> or <a href="{% url 'account_signup' %}">sign up</a>.</p>
+  {% endif %}
+{% endblock %}
